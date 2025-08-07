@@ -1,0 +1,32 @@
+{
+  "name": "digital-signature-system",
+  "version": "1.0.0",
+  "description": "Digital signature system for Word documents",
+  "main": "server/index.js",
+  "scripts": {
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "cd server && npm run dev",
+    "client": "cd client && npm run dev",
+    "build": "cd client && npm run build",
+    "build-and-start": "npm run build && npm run start",
+    "start": "cd server && npm start",
+    "install-all": "npm install && cd client && npm install && cd ../server && npm install",
+    "setup": "npm run install-all && npm run build",
+    "test-email": "node test-email.js"
+  },
+  "keywords": [
+    "digital-signature",
+    "document",
+    "react",
+    "nodejs"
+  ],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.1",
+    "nodemailer": "^7.0.5"
+  }
+}
